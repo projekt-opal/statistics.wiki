@@ -1,1 +1,2 @@
-Welcome to the statistics wiki!
+SPARQL validator & beautifier  
+http://sparql.org/
