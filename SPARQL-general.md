@@ -24,3 +24,13 @@ WHERE
       { ?s  ?p  ?o }
   }
 ```
+
+Get all predicates
+```
+SELECT DISTINCT  ?predicate
+WHERE
+  { GRAPH ?g
+      { ?s  ?predicate  ?o }
+  }
+ORDER BY ?predicate
+```
